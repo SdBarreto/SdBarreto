@@ -1,13 +1,7 @@
-- 👋 Hi, I’m @SdBarreto
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+# Falae, eu sou o Barreto! 👋
 
-<!---
-SdBarreto/SdBarreto is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
-Estou interessado em Python, Pentest, me tornar um bom full stack ...
-Estou a proucura de emprego na área de programação, tenho disponibilidade de horários e aprendo muito rápido
-contate-me através do Whatsapp 021968889729
+Tô estudando Python e quero me tornar desenvolvedor full stack. Gosto de entender como as coisas funcionam por trás da tela, seja na lógica de um jogo, como um tower defense, ou na segurança de uma aplicação. É por isso que também me interesso por pentest.
+
+Busco uma oportunidade em desenvolvimento de software pra colocar o que estudo em prática, contribuir com uma equipe e aprender com quem já trabalha na área. Aprendo rápido e tenho flexibilidade de horários.
+
+ Fala comigo pelo WhatsApp https://wa.me/5521968889729
